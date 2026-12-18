@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx=".3" cy=".2" r="1"><stop offset="0" stop-color="#1b3f86"/><stop offset="1" stop-color="#050b1f"/></radialGradient>
+    <radialGradient id="ea" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#7fd0ff"/><stop offset=".55" stop-color="#1f6fd0"/><stop offset="1" stop-color="#0a2a66"/></radialGradient>
+    <radialGradient id="sh" cx=".25" cy=".25" r=".9"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <g fill="#fff"><circle cx="90" cy="100" r="3"/><circle cx="430" cy="80" r="4"/><circle cx="400" cy="420" r="3"/><circle cx="70" cy="380" r="4"/><circle cx="250" cy="50" r="2.5"/></g>
+  <ellipse cx="256" cy="268" rx="205" ry="64" fill="none" stroke="#7fd0ff" stroke-opacity=".6" stroke-width="6" transform="rotate(-22 256 268)"/>
+  <circle cx="256" cy="256" r="128" fill="url(#ea)"/>
+  <path d="M170 220c30-30 60-20 80-5s10 40-20 45-60-5-60-40zM275 290c25-10 55 0 60 25s-25 45-50 35-25-50-10-60z" fill="#3fa65a" opacity=".9"/>
+  <circle cx="256" cy="256" r="128" fill="url(#sh)"/>
+  <circle cx="400" cy="168" r="26" fill="#ffd23f"/><circle cx="400" cy="168" r="40" fill="#ffd23f" opacity=".25"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "Space Adventure: Petualangan Menjelajahi Bumi",
+  "short_name": "Space Adventure",
+  "description": "Media belajar interaktif rotasi dan revolusi Bumi untuk siswa kelas VI SD.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#050b1f",
+  "theme_color": "#050b1f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

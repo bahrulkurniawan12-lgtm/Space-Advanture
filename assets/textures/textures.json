@@ -1,0 +1,4 @@
+{
+  "catatan": "Opsional. Taruh foto equirectangular (rasio 2:1) di assets/textures/2k/ dan assets/textures/4k/, lalu daftarkan di 'files'. Contoh: \"earth\": \"img-earth-day.jpg\". Kunci yang dikenali: earth, night, clouds, moon, sun, mercury, venus, mars, jupiter, saturn, uranus, neptune. Berkas yang tidak ada dilewati.",
+  "files": {}
+}
