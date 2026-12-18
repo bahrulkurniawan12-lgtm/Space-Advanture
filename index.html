@@ -83,8 +83,9 @@
     #bg,
     #fx {
       position: absolute;
-      left: 0;
-      top: 0;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
       width: 1280px;
       height: 720px;
       pointer-events: none
@@ -1115,7 +1116,9 @@
     /* tata surya */
     .solar__cv {
       position: absolute;
-      inset: 0;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
       width: 1280px;
       height: 720px;
       cursor: pointer
@@ -1277,7 +1280,9 @@
     .map__path,
     .map__nodes {
       position: absolute;
-      inset: 0;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
       width: 1280px;
       height: 720px;
       pointer-events: none
@@ -2945,9 +2950,11 @@
       const s = Math.min(innerWidth / 1280, innerHeight / 720);
       window.stageScale = s;
       const st = $('#stage');
+      st.style.width = Math.max(1280, Math.round(innerWidth / s)) + 'px';
+      st.style.height = Math.max(720, Math.round(innerHeight / s)) + 'px';
       st.style.transform = `scale(${s})`;
-      st.style.left = ((innerWidth - 1280 * s) / 2) + 'px';
-      st.style.top = ((innerHeight - 720 * s) / 2) + 'px';
+      st.style.left = '0px';
+      st.style.top = '0px';
       document.body.classList.toggle('is-portrait', innerHeight > innerWidth * 1.05);
     }
   </script>
