@@ -1,5 +1,5 @@
 /* Service Worker Space Adventure: mode offline untuk dipakai di kelas tanpa internet */
-const VERSI = 'space-adventure-v1.0.28';
+const VERSI = 'space-adventure-v1.0.29';
 const INTI = [
   './',
   'index.html',
